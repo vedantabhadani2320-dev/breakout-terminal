@@ -728,7 +728,8 @@ def compute_momo_core(hist, universe, regime, as_of):
     else:
         holdings = ranked
         rebalanced = True
-    prev_syms = {h["sym"] for h in (prev or {}).get("holdings", [])}
+    prev_by_sym = {h["sym"]: h for h in (prev or {}).get("holdings", [])}
+    prev_syms = set(prev_by_sym)
 
     out = {
         "month": month,
@@ -740,6 +741,8 @@ def compute_momo_core(hist, universe, regime, as_of):
     for sym in holdings:
         df = hist.get(sym)
         if df is None:
+            if sym in prev_by_sym:      # keep last known values, don't drop the holding
+                out["holdings"].append(prev_by_sym[sym])
             continue
         c = df["Close"]
         out["holdings"].append({
