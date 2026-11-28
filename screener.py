@@ -49,6 +49,7 @@ DASHBOARD = HERE / "dashboard.html"
 UNIVERSE_SIZE = 1250
 HISTORY_PERIOD = "15mo"
 CHUNK = 100
+MIN_COVERAGE = 0.7           # abort the run if fewer symbols than this download
 MIN_TURNOVER_CR = 3.0        # 20-day avg turnover floor (crores); universe is broader now
 NEAR_PCT = 1.5
 ATR_STOP_MULT = 2.0
@@ -769,6 +770,9 @@ def main():
     print("Downloading daily history via yfinance ...")
     hist = download_history(list(universe))
     print(f"Got usable history for {len(hist)} symbols")
+    if len(hist) < MIN_COVERAGE * len(universe):
+        raise SystemExit(f"ABORTED: only {len(hist)} of {len(universe)} symbols downloaded "
+                         "(network or data-source problem). Dashboard and portfolio left unchanged.")
 
     regime = market_regime()
     nifty_ret21 = None
