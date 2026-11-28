@@ -11,7 +11,7 @@ Replays signals bar-by-bar on the same top-turnover universe:
   -> one open position per symbol; re-entry allowed after exit
   -> entries gapping >5% above signal close are skipped (no chasing)
 
-Strategies compared:
+Strategies compared (each simulated on its own; the trades CSV holds D20):
   D20      all 20-day Donchian breakouts
   D55      all 55-day Donchian breakouts
   A-GRADE  D55 + RS rating >= 80 + vol_ratio >= 1.5 + RSI < 78
@@ -78,8 +78,10 @@ def rs_rank_matrix(hist):
     return blend.rank(axis=1, pct=True).mul(98).add(1)
 
 
-def simulate(hist, rs_mat, exit_mode="fixed"):
-    """exit_mode 'fixed': 2R target / 2xATR stop. 'trail': chandelier stop, no target."""
+def simulate(hist, rs_mat, exit_mode="fixed", accept=lambda signal: True):
+    """exit_mode 'fixed': 2R target / 2xATR stop. 'trail': chandelier stop, no target.
+    accept: the strategy's filter, applied before a position opens, so a signal the
+    strategy would never take cannot block the symbol's later ones."""
     max_hold = MAX_HOLD if exit_mode == "fixed" else MAX_HOLD_TRAIL
     trades = []
     for sym, df in hist.items():
@@ -108,6 +110,21 @@ def simulate(hist, rs_mat, exit_mode="fixed"):
             d20 = close > float(don20.iloc[t])
             d55 = close > float(don55.iloc[t])
             if not d20:
+                continue
+
+            vol_ratio = float(v.iloc[t]) / float(vol20.iloc[t]) if vol20.iloc[t] > 0 else 0
+            try:
+                rs = float(rs_mat.loc[df.index[t], sym])
+            except KeyError:
+                rs = np.nan
+            signal = {
+                "signal_date": str(df.index[t].date()),
+                "d55": d55,
+                "rs": None if np.isnan(rs) else round(rs),
+                "rsi": round(float(rsi14.iloc[t]), 1),
+                "vol_ratio": round(vol_ratio, 2),
+            }
+            if not accept(signal):
                 continue
 
             entry = float(o.iloc[t + 1])
@@ -147,20 +164,12 @@ def simulate(hist, rs_mat, exit_mode="fixed"):
                 exit_px, exit_i = float(c.iloc[k]), k
                 reason = "time" if k == t + max_hold else "open"
 
-            vol_ratio = float(v.iloc[t]) / float(vol20.iloc[t]) if vol20.iloc[t] > 0 else 0
-            try:
-                rs = float(rs_mat.loc[df.index[t], sym])
-            except KeyError:
-                rs = np.nan
             trades.append({
                 "symbol": sym,
-                "signal_date": str(df.index[t].date()),
+                "signal_date": signal["signal_date"],
                 "entry_date": str(df.index[t + 1].date()),
                 "exit_date": str(df.index[exit_i].date()),
-                "d55": d55,
-                "rs": None if np.isnan(rs) else round(rs),
-                "rsi": round(float(rsi14.iloc[t]), 1),
-                "vol_ratio": round(vol_ratio, 2),
+                **signal,
                 "entry": round(entry, 2),
                 "stop": round(stop, 2),
                 "target": round(target, 2),
@@ -242,15 +251,19 @@ def benchmark():
     return ret, str(window.index[0].date()), str(window.index[-1].date()), riskon
 
 
-def subsets(trades, riskon):
-    t = trades.copy()
-    t["_sd"] = pd.to_datetime(t["signal_date"])
-    t["riskon"] = t["_sd"].map(riskon).fillna(False)
-    d55 = t[t["d55"]]
-    ag = t[t["d55"] & (t["rs"].fillna(0) >= 80)
-           & (t["vol_ratio"] >= 1.5) & (t["rsi"] < 78)]
-    return [("D20 (all)", t, "vol_ratio"), ("D55", d55, "vol_ratio"),
-            ("A-GRADE", ag, "rs"), ("A-GRADE risk-on", ag[ag["riskon"]], "rs")]
+def strategies(riskon):
+    """(label, signal filter, portfolio tie-break column); each is simulated on its own."""
+    def a_grade(s):
+        return (s["d55"] and (s["rs"] or 0) >= 80
+                and s["vol_ratio"] >= 1.5 and s["rsi"] < 78)
+
+    def a_grade_risk_on(s):
+        return a_grade(s) and bool(riskon.get(pd.Timestamp(s["signal_date"]), False))
+
+    return [("D20 (all)", lambda s: True, "vol_ratio"),
+            ("D55", lambda s: s["d55"], "vol_ratio"),
+            ("A-GRADE", a_grade, "rs"),
+            ("A-GRADE risk-on", a_grade_risk_on, "rs")]
 
 
 def build_report(sections, trades, bench, span):
@@ -331,18 +344,22 @@ def main():
     sections, fixed_trades = [], None
     for mode, title in (("fixed", "Fixed 2R exit"), ("trail", "Trailing chandelier exit")):
         print(f"Simulating trades ({mode}) ...")
-        trades = simulate(hist, rs_mat, mode)
+        subs = []
+        for label, accept, prefer in strategies(riskon):
+            df = simulate(hist, rs_mat, mode, accept)
+            if not df.empty:
+                df["sector"] = df["symbol"].map(
+                    lambda s: universe.get(s, {}).get("industry", "—"))
+            subs.append((label, df, prefer))
+        trades = subs[0][1]                    # all D20: the CSV and best/worst tables
         if trades.empty:
             print("No trades generated."); return
-        trades["sector"] = trades["symbol"].map(
-            lambda s: universe.get(s, {}).get("industry", "—"))
         csv_path = TRADES_CSV if mode == "fixed" else \
             TRADES_CSV.with_name("backtest_trades_trail.csv")
         trades.to_csv(csv_path, index=False)
         if mode == "fixed":
             fixed_trades = trades
 
-        subs = subsets(trades, riskon)
         all_stats = [stats(df, label) for label, df, _ in subs]
         port_stats = [portfolio_sim(df, label, prefer=pref) for label, df, pref in subs]
         sections.append((title, all_stats, port_stats))

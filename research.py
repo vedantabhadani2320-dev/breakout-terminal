@@ -236,7 +236,10 @@ def entry_retest(x, sig):
     return None
 
 
-def run_strategy(gen, engine, entry_fn=entry_open, stop_kind="atr", tag=None):
+def run_strategy(gen, engine, entry_fn=entry_open, stop_kind="atr", tag=None,
+                 accept=None, gate=None):
+    """accept (signal filter) and gate (daily on/off series) apply before a position
+    opens, so a signal this variant would never take cannot block later ones."""
     trades = []
     for sym, x in PREP.items():
         rs_col = RS_MAT[sym].reindex(pd.Index(x["idx"])).to_numpy(float) \
@@ -244,6 +247,10 @@ def run_strategy(gen, engine, entry_fn=entry_open, stop_kind="atr", tag=None):
         last_exit = -1
         for sig in gen(sym, x, rs_col):
             if sig["t"] <= last_exit:
+                continue
+            if accept is not None and not accept(sig):
+                continue
+            if gate is not None and not gate.get(x["idx"][sig["t"]], False):
                 continue
             ent = entry_fn(x, sig)
             if ent is None:
@@ -326,14 +333,8 @@ def portfolio(df, label, slots=10, sector_cap=3, heat_cap=5, prefer=None):
     return {"variant": label, "taken": taken, "ret%": round(equity - 100, 2)}
 
 
-def agrade(df):
-    return df[df.d55 & (df.rs >= 80) & (df.vol_ratio >= 1.5) & (df.rsi < 78)]
-
-
-def gated(df, gate_series):
-    g = (gate_series.reindex(pd.DatetimeIndex(df["date"]))
-         .fillna(False).astype(bool).to_numpy())
-    return df[g]
+def is_agrade(s):
+    return s["d55"] and s["rs"] >= 80 and s["vol_ratio"] >= 1.5 and s["rsi"] < 78
 
 
 def show(rows, title):
@@ -352,13 +353,11 @@ def save(stage, rows):
 
 def stage_exits():
     rows = []
-    base = run_strategy(gen_breakout, "fixed")
     for eng in ("fixed", "ftstop", "partial", "partial_ft"):
-        df = base if eng == "fixed" else run_strategy(gen_breakout, eng)
-        ag = gated(agrade(df), EMA_GATE)
+        ag = run_strategy(gen_breakout, eng, accept=is_agrade, gate=EMA_GATE)
         rows.append({**stats(ag, f"A-grade riskON | {eng}"),
                      **{"port%": portfolio(ag, "", prefer="rs")["ret%"]}})
-        d55 = df[df.d55]
+        d55 = run_strategy(gen_breakout, eng, accept=lambda s: s["d55"])
         rows.append({**stats(d55, f"D55 all | {eng}"),
                      **{"port%": portfolio(d55, "", prefer="vol_ratio")["ret%"]}})
     save("exits", show(rows, "EXIT ENGINES (net of costs)"))
@@ -367,16 +366,14 @@ def stage_exits():
 def stage_entries():
     rows = []
     for name, fn in (("next_open", entry_open), ("retest_3d", entry_retest)):
-        df = run_strategy(gen_breakout, "fixed", entry_fn=fn)
-        ag = gated(agrade(df), EMA_GATE)
+        ag = run_strategy(gen_breakout, "fixed", entry_fn=fn,
+                          accept=is_agrade, gate=EMA_GATE)
         rows.append({**stats(ag, f"A-grade riskON | {name}"),
                      **{"port%": portfolio(ag, "", prefer="rs")["ret%"]}})
     save("entries", show(rows, "ENTRY STYLE (fixed 2R, net)"))
 
 
 def stage_gates():
-    df = run_strategy(gen_breakout, "fixed")
-    ag = agrade(df)
     pct50_rising = PCT50 > PCT50.shift(5)
     gates = {
         "no gate": pd.Series(True, index=PCT50.index),
@@ -389,7 +386,7 @@ def stage_gates():
     }
     rows = []
     for name, g in gates.items():
-        sub = gated(ag, g)
+        sub = run_strategy(gen_breakout, "fixed", accept=is_agrade, gate=g)
         rows.append({**stats(sub, f"A-grade | {name}"),
                      **{"port%": portfolio(sub, "", prefer="rs")["ret%"]}})
     save("gates", show(rows, "REGIME GATES (A-grade, fixed 2R, net)"))
@@ -402,7 +399,7 @@ def stage_sleeves():
         pb = run_strategy(gen_pullback, eng, stop_kind="swing")
         rows.append({**stats(pb, f"pullback all | {eng}"),
                      **{"port%": portfolio(pb, "", prefer="rs")["ret%"]}})
-        weak = gated(pb, ~EMA_GATE)
+        weak = run_strategy(gen_pullback, eng, stop_kind="swing", gate=~EMA_GATE)
         rows.append(stats(weak, f"pullback weak-tape | {eng}"))
     # episodic pivot
     for eng in ("fixed", "partial_ft"):
@@ -413,7 +410,7 @@ def stage_sleeves():
     wo = run_strategy(gen_washout, "rsi2exit", stop_kind="atr25")
     rows.append({**stats(wo, "washout all"),
                  **{"port%": portfolio(wo, "")["ret%"]}})
-    weak = gated(wo, ~EMA_GATE)
+    weak = run_strategy(gen_washout, "rsi2exit", stop_kind="atr25", gate=~EMA_GATE)
     rows.append(stats(weak, "washout weak-tape only"))
     save("sleeves", show(rows, "NEW SLEEVES (net of costs)"))
 
