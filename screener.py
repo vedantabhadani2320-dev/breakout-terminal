@@ -563,7 +563,7 @@ FRESH_SIGNALS = ("D20_BREAKOUT", "D55_BREAKOUT", "W52_BREAKOUT")
 
 
 def is_agrade(r):
-    """Same rule the backtest validated: D55 breakout + RS>=80 + Vol>=1.5x + RSI<78."""
+    """Same rule the backtest measures: D55 breakout + RS>=80 + Vol>=1.5x + RSI<78."""
     return ("D55_BREAKOUT" in r["signals"] and r["rs"] >= 80
             and r["vol_ratio"] >= 1.5 and r["rsi"] < 78)
 

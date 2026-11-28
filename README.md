@@ -27,7 +27,7 @@ and a sector-rotation strip (breakout count + median RS per industry).
 
 - **Regime banner** (Nifty vs 50/200 EMA) + **breadth gauges** (% above 200/50 EMA,
   advancers, new 52w highs) — how aggressive to be today
-- **★ A-grade spotlight** cards with mini candle charts (the proven subset)
+- **★ A-grade spotlight** cards with mini candle charts (the strictest filter)
 - Click any row → **full candlestick chart** with EMA20/50, D20 trigger and
   entry/stop/target drawn, plus indicator grid
 - **Position sizing**: set capital + %-risk once (saved in browser) → live Qty column
@@ -36,9 +36,27 @@ and a sector-rotation strip (breakout count + median RS per industry).
 ## Backtest
 
 `python backtest.py [sessions]` — 63 = 3 months (default), 490 = 2 years. Compares
-fixed-2R vs trailing exits across D20/D55/A-grade/A-grade-risk-on. Key findings (2y):
-raw breakouts lose money; **A-grade + risk-on regime +20%** vs flat Nifty; fixed 2R
-target beats trailing stops. Report: `backtest.html`.
+fixed-2R vs trailing exits across D20/D55/A-grade/A-grade-risk-on. Report: `backtest.html`.
+
+**No reliable edge found** (corrected 29 Nov 2026). An earlier "+20%" came from a bug
+that let other trades block A-grade signals. The `backtest.py` and `research.py` in this
+repository still have that bug (the fix is not yet published). Corrected results, fixed
+2R exit, 490 sessions to 3 Jul 2026, Nifty -0.2% over the same window:
+
+| Signals | Avg trade, before costs | 10-slot portfolio, after costs |
+|---|---|---|
+| All 20-day breakouts | -0.29% | -38.4% |
+| 55-day breakouts | +0.08% | +12.0% |
+| A-grade | +0.17% | -31.0% |
+| A-grade, risk-on market | +0.11% | +11.2% |
+
+- All four averages are below the assumed 0.35% round-trip cost.
+- With costs deducted per trade (corrected research run), A-grade risk-on averages
+  -0.24% a trade (profit factor 0.95), portfolio -3.1%.
+- One market filter tried (breadth above 55% and rising) shows +0.23% a trade after
+  costs, but its portfolio lost 12.6%. It was picked from several on the same data.
+- Portfolio figures swing with which signals fill the 10 slots; judge by the average trade.
+- The fixed 2R target still beats the trailing stop on average per trade in all four rows.
 
 ## Universe
 
