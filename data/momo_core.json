@@ -1,120 +1,133 @@
 {
- "month": "2026-11",
- "rebalanced_today": false,
+ "month": "2026-12",
+ "rebalanced_today": true,
  "exposure": 1.0,
  "holdings": [
   {
+   "sym": "SIGMAADV",
+   "industry": "\u2014",
+   "close": 1023.6,
+   "chg_pct": 5.0,
+   "mom_pct": 408.6,
+   "status": "ADD"
+  },
+  {
    "sym": "CUPID",
    "industry": "Fast Moving Consumer Goods",
-   "close": 419.95,
-   "chg_pct": 7.82,
-   "mom_pct": 366.4,
+   "close": 424.7,
+   "chg_pct": 1.13,
+   "mom_pct": 375.7,
    "status": "HOLD"
   },
   {
    "sym": "INDSWFTLAB",
    "industry": "\u2014",
-   "close": 316.65,
-   "chg_pct": 1.25,
+   "close": 321.95,
+   "chg_pct": 2.94,
    "mom_pct": 276.8,
    "status": "HOLD"
   },
   {
-   "sym": "MTARTECH",
-   "industry": "Capital Goods",
-   "close": 5873.0,
-   "chg_pct": 1.25,
-   "mom_pct": 0,
-   "status": "HOLD"
-  },
-  {
-   "sym": "SHREEJISPG",
+   "sym": "SPECTRUM",
    "industry": "\u2014",
-   "close": 922.55,
-   "chg_pct": -0.12,
-   "mom_pct": 181.6,
-   "status": "HOLD"
+   "close": 3894.7,
+   "chg_pct": 5.7,
+   "mom_pct": 235.7,
+   "status": "ADD"
   },
   {
-   "sym": "SANSERA",
-   "industry": "Automobile and Auto Components",
-   "close": 4871.1,
-   "chg_pct": 2.72,
-   "mom_pct": 165.1,
-   "status": "HOLD"
-  },
-  {
-   "sym": "SAKAR",
+   "sym": "AEROFLEX",
    "industry": "\u2014",
-   "close": 964.9,
-   "chg_pct": -0.22,
-   "mom_pct": 173.3,
+   "close": 490.95,
+   "chg_pct": 0.27,
+   "mom_pct": 192.3,
    "status": "HOLD"
   },
   {
    "sym": "WELCORP",
    "industry": "Capital Goods",
-   "close": 2319.8,
-   "chg_pct": 0.78,
-   "mom_pct": 203.1,
+   "close": 2325.2,
+   "chg_pct": 0.23,
+   "mom_pct": 189.7,
    "status": "HOLD"
   },
   {
-   "sym": "GCSL",
-   "industry": "\u2014",
-   "close": 853.8,
-   "chg_pct": 0.26,
-   "mom_pct": 103.6,
+   "sym": "MTARTECH",
+   "industry": "Capital Goods",
+   "close": 7001.0,
+   "chg_pct": 19.21,
+   "mom_pct": 181.9,
    "status": "HOLD"
   },
   {
-   "sym": "AEROFLEX",
+   "sym": "SAKAR",
    "industry": "\u2014",
-   "close": 489.65,
-   "chg_pct": 1.03,
-   "mom_pct": 183.3,
+   "close": 973.0,
+   "chg_pct": 0.62,
+   "mom_pct": 173.3,
    "status": "HOLD"
+  },
+  {
+   "sym": "SSWL",
+   "industry": "\u2014",
+   "close": 489.0,
+   "chg_pct": -3.26,
+   "mom_pct": 172.3,
+   "status": "ADD"
   },
   {
    "sym": "SHILPAMED",
    "industry": "Healthcare",
-   "close": 890.85,
-   "chg_pct": 5.27,
-   "mom_pct": 166.5,
+   "close": 908.7,
+   "chg_pct": 2.0,
+   "mom_pct": 166.8,
    "status": "HOLD"
+  },
+  {
+   "sym": "SHREEJISPG",
+   "industry": "\u2014",
+   "close": 926.25,
+   "chg_pct": 0.4,
+   "mom_pct": 165.6,
+   "status": "HOLD"
+  },
+  {
+   "sym": "WHEELS",
+   "industry": "\u2014",
+   "close": 2284.1,
+   "chg_pct": 0.81,
+   "mom_pct": 162.2,
+   "status": "ADD"
+  },
+  {
+   "sym": "SKYGOLD",
+   "industry": "Consumer Durables",
+   "close": 897.7,
+   "chg_pct": 2.9,
+   "mom_pct": 159.7,
+   "status": "ADD"
   },
   {
    "sym": "RPTECH",
    "industry": "\u2014",
-   "close": 649.6,
-   "chg_pct": -0.47,
-   "mom_pct": 0,
+   "close": 688.15,
+   "chg_pct": 5.93,
+   "mom_pct": 157.7,
    "status": "HOLD"
   },
   {
-   "sym": "CPPLUS",
-   "industry": "Capital Goods",
-   "close": 4312.0,
-   "chg_pct": 0.11,
-   "mom_pct": 147.6,
-   "status": "HOLD"
-  },
-  {
-   "sym": "AHCL",
-   "industry": "\u2014",
-   "close": 24.95,
-   "chg_pct": 0.44,
-   "mom_pct": 57.3,
-   "status": "HOLD"
-  },
-  {
-   "sym": "DEEDEV",
-   "industry": "\u2014",
-   "close": 458.55,
-   "chg_pct": 4.99,
-   "mom_pct": 0,
+   "sym": "SANSERA",
+   "industry": "Automobile and Auto Components",
+   "close": 4967.1,
+   "chg_pct": 1.97,
+   "mom_pct": 157.4,
    "status": "HOLD"
   }
  ],
- "exits": []
+ "exits": [
+  "AHCL",
+  "CPPLUS",
+  "DEEDEV",
+  "GCSL"
+ ]
 }
