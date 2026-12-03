@@ -28768,6 +28768,23 @@
    "return_pct": null,
    "last_price": 1841.5,
    "last_date": "2026-12-03"
+  },
+  {
+   "symbol": "KITEX",
+   "grade": "RAW",
+   "signal": "D20_BREAKOUT",
+   "reason": "55-day channel breakout \u2014 RS 95, Vol 7.4x, RSI 78.6, Dlv 6% \u2014 raw signal",
+   "industry": "Textiles",
+   "entry_date": "2026-12-03",
+   "entry_price": 183.9,
+   "stop": 163.65,
+   "target": 224.4,
+   "status": "OPEN",
+   "exit_date": null,
+   "exit_price": null,
+   "return_pct": null,
+   "last_price": 183.9,
+   "last_date": "2026-12-03"
   }
  ],
  "nav_history": [
@@ -29930,9 +29947,9 @@
    "a_nav": 99.413,
    "a_trades": 339,
    "raw_nav": 100.181,
-   "raw_trades": 1358,
+   "raw_trades": 1359,
    "tot_nav": 100.028,
-   "tot_trades": 1697,
+   "tot_trades": 1698,
    "nifty_idx": 106.564,
    "day_pnl_frac": 1.262516,
    "day_base_trades": 1679
