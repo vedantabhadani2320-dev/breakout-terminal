@@ -30247,6 +30247,23 @@
    "return_pct": null,
    "last_price": 389.8,
    "last_date": "2026-12-08"
+  },
+  {
+   "symbol": "FORCEMOT",
+   "grade": "RAW",
+   "signal": "D20_BREAKOUT",
+   "reason": "55-day channel breakout \u2014 RS 93, Vol 3.25x, RSI 83.4, Dlv 30% \u2014 raw signal",
+   "industry": "Automobile and Auto Components",
+   "entry_date": "2026-12-08",
+   "entry_price": 24190.0,
+   "stop": 22523.9,
+   "target": 27522.2,
+   "status": "OPEN",
+   "exit_date": null,
+   "exit_price": null,
+   "return_pct": null,
+   "last_price": 24190.0,
+   "last_date": "2026-12-08"
   }
  ],
  "nav_history": [
@@ -31444,10 +31461,10 @@
    "date": "2026-12-08",
    "a_nav": 99.564,
    "a_trades": 356,
-   "raw_nav": 100.318,
-   "raw_trades": 1428,
+   "raw_nav": 100.317,
+   "raw_trades": 1429,
    "tot_nav": 100.167,
-   "tot_trades": 1784,
+   "tot_trades": 1785,
    "nifty_idx": 107.697,
    "day_pnl_frac": 0.515776,
    "day_base_trades": 1760
