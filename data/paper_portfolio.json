@@ -4218,8 +4218,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 44.42,
-   "last_date": "2026-12-15"
+   "last_price": 43.69,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "FIEMIND",
@@ -17648,8 +17648,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 383.45,
-   "last_date": "2026-12-15"
+   "last_price": 384.75,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "CLEANMAX",
@@ -18277,8 +18277,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 1180.5,
-   "last_date": "2026-12-15"
+   "last_price": 1193.7,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "SANSERA",
@@ -19106,10 +19106,10 @@
    "entry_price": 404.35,
    "stop": 364.54,
    "target": 483.97,
-   "status": "OPEN",
-   "exit_date": null,
-   "exit_price": null,
-   "return_pct": null,
+   "status": "TARGET",
+   "exit_date": "2026-12-16",
+   "exit_price": 483.97,
+   "return_pct": 19.69,
    "last_price": 474.95,
    "last_date": "2026-12-15"
   },
@@ -22153,8 +22153,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 373.85,
-   "last_date": "2026-12-15"
+   "last_price": 370.3,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "QPOWER",
@@ -22204,8 +22204,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 184.54,
-   "last_date": "2026-12-15"
+   "last_price": 182.75,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "RSYSTEMS",
@@ -23237,10 +23237,10 @@
    "entry_price": 1570.3,
    "stop": 1477.36,
    "target": 1756.18,
-   "status": "OPEN",
-   "exit_date": null,
-   "exit_price": null,
-   "return_pct": null,
+   "status": "STOP",
+   "exit_date": "2026-12-16",
+   "exit_price": 1477.36,
+   "return_pct": -5.92,
    "last_price": 1492.4,
    "last_date": "2026-12-15"
   },
@@ -23598,8 +23598,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 779.9,
-   "last_date": "2026-12-15"
+   "last_price": 755.55,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "INDHOTEL",
@@ -23768,8 +23768,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 2630.0,
-   "last_date": "2026-12-15"
+   "last_price": 2579.3,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "JUSTDIAL",
@@ -23972,8 +23972,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 56.82,
-   "last_date": "2026-12-10"
+   "last_price": 55.96,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "PARACABLES",
@@ -24006,8 +24006,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 350.25,
-   "last_date": "2026-12-15"
+   "last_price": 345.65,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "PNB",
@@ -24108,8 +24108,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 4189.7,
-   "last_date": "2026-12-15"
+   "last_price": 4216.1,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "PVRINOX",
@@ -24261,8 +24261,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 4476.1,
-   "last_date": "2026-12-15"
+   "last_price": 4415.1,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "SASKEN",
@@ -24397,8 +24397,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 2286.5,
-   "last_date": "2026-12-15"
+   "last_price": 2246.2,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "SAREGAMA",
@@ -24516,8 +24516,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 76.21,
-   "last_date": "2026-12-15"
+   "last_price": 76.8,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "GUFICBIO",
@@ -24550,8 +24550,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 2076.3,
-   "last_date": "2026-12-15"
+   "last_price": 2069.0,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "TFCILTD",
@@ -24567,8 +24567,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 172.28,
-   "last_date": "2026-12-15"
+   "last_price": 169.6,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "UNOMINDA",
@@ -24584,8 +24584,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 1451.6,
-   "last_date": "2026-12-15"
+   "last_price": 1438.5,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "AARTIDRUGS",
@@ -24601,8 +24601,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 537.0,
-   "last_date": "2026-12-15"
+   "last_price": 533.0,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "MANKIND",
@@ -24618,8 +24618,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 2822.1,
-   "last_date": "2026-12-15"
+   "last_price": 2804.0,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "CHEMPLASTS",
@@ -24771,8 +24771,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 955.0,
-   "last_date": "2026-12-15"
+   "last_price": 953.1,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "PPLPHARMA",
@@ -24788,8 +24788,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 272.76,
-   "last_date": "2026-12-15"
+   "last_price": 268.65,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "IGIL",
@@ -24839,8 +24839,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 1097.6,
-   "last_date": "2026-12-15"
+   "last_price": 1091.4,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "TVSMOTOR",
@@ -24924,8 +24924,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 918.55,
-   "last_date": "2026-12-15"
+   "last_price": 894.2,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "AIIL",
@@ -24958,8 +24958,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 4261.0,
-   "last_date": "2026-12-15"
+   "last_price": 4351.1,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "MAHABANK",
@@ -25043,8 +25043,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 1383.4,
-   "last_date": "2026-12-15"
+   "last_price": 1367.0,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "HDFCBANK",
@@ -25128,8 +25128,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 106.85,
-   "last_date": "2026-12-15"
+   "last_price": 105.64,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "DLF",
@@ -25145,8 +25145,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 810.25,
-   "last_date": "2026-12-15"
+   "last_price": 800.1,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "GLAXO",
@@ -25162,8 +25162,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 2857.8,
-   "last_date": "2026-12-15"
+   "last_price": 2825.1,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "KALYANKJIL",
@@ -25247,8 +25247,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 2042.6,
-   "last_date": "2026-12-15"
+   "last_price": 2061.8,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "OBEROIRLTY",
@@ -25315,8 +25315,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 738.65,
-   "last_date": "2026-12-15"
+   "last_price": 727.1,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "FMGOETZE",
@@ -25417,8 +25417,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 1636.0,
-   "last_date": "2026-12-15"
+   "last_price": 1635.7,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "ASHOKLEY",
@@ -25485,8 +25485,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 1248.0,
-   "last_date": "2026-12-15"
+   "last_price": 1244.9,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "ALKEM",
@@ -25519,8 +25519,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 1757.0,
-   "last_date": "2026-12-15"
+   "last_price": 1754.4,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "BALUFORGE",
@@ -25536,8 +25536,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 518.9,
-   "last_date": "2026-12-15"
+   "last_price": 522.55,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "ASTERDM",
@@ -25570,8 +25570,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 1084.0,
-   "last_date": "2026-12-15"
+   "last_price": 1087.1,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "ABCAPITAL",
@@ -25587,8 +25587,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 411.35,
-   "last_date": "2026-12-15"
+   "last_price": 411.0,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "WABAG",
@@ -25621,8 +25621,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 3523.2,
-   "last_date": "2026-12-15"
+   "last_price": 3490.6,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "BANKINDIA",
@@ -25672,8 +25672,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 129.74,
-   "last_date": "2026-12-15"
+   "last_price": 126.27,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "PGEL",
@@ -25689,8 +25689,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 570.0,
-   "last_date": "2026-12-15"
+   "last_price": 566.6,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "HINDALCO",
@@ -25740,8 +25740,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 3355.4,
-   "last_date": "2026-12-15"
+   "last_price": 3320.3,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "MANOMAY",
@@ -25757,8 +25757,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 283.2,
-   "last_date": "2026-12-15"
+   "last_price": 281.8,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "AUROPHARMA",
@@ -25774,8 +25774,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 1917.1,
-   "last_date": "2026-12-15"
+   "last_price": 1898.0,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "ICICIBANK",
@@ -25791,8 +25791,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 1667.5,
-   "last_date": "2026-12-15"
+   "last_price": 1649.8,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "WESTLIFE",
@@ -25859,8 +25859,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 1288.0,
-   "last_date": "2026-12-15"
+   "last_price": 1308.5,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "PETRONET",
@@ -25927,8 +25927,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 346.35,
-   "last_date": "2026-12-15"
+   "last_price": 341.4,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "HMAAGRO",
@@ -25944,8 +25944,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 36.55,
-   "last_date": "2026-12-15"
+   "last_price": 38.26,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "DCBBANK",
@@ -26012,8 +26012,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 8460.0,
-   "last_date": "2026-12-15"
+   "last_price": 8397.5,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "AJMERA",
@@ -26046,8 +26046,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 525.05,
-   "last_date": "2026-12-15"
+   "last_price": 538.5,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "ARIS",
@@ -26080,8 +26080,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 137.2,
-   "last_date": "2026-12-15"
+   "last_price": 137.66,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "PGIL",
@@ -26097,8 +26097,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 1545.1,
-   "last_date": "2026-12-15"
+   "last_price": 1573.6,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "SPORTKING",
@@ -26114,8 +26114,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 245.65,
-   "last_date": "2026-12-15"
+   "last_price": 240.7,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "GCSL",
@@ -26131,8 +26131,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 894.1,
-   "last_date": "2026-12-15"
+   "last_price": 908.15,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "CEMPRO",
@@ -26165,8 +26165,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 2066.8,
-   "last_date": "2026-12-15"
+   "last_price": 2069.9,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "CHALET",
@@ -26182,8 +26182,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 879.9,
-   "last_date": "2026-12-15"
+   "last_price": 877.3,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "SUBEXLTD",
@@ -26199,8 +26199,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 21.65,
-   "last_date": "2026-12-15"
+   "last_price": 21.23,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "JSWINFRA",
@@ -26301,8 +26301,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 3957.0,
-   "last_date": "2026-12-15"
+   "last_price": 3937.2,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "GOKEX",
@@ -26335,8 +26335,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 6406.5,
-   "last_date": "2026-12-15"
+   "last_price": 6257.0,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "BEML",
@@ -26352,8 +26352,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 2370.8,
-   "last_date": "2026-12-15"
+   "last_price": 2358.9,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "JLHL",
@@ -26386,8 +26386,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 1268.0,
-   "last_date": "2026-12-15"
+   "last_price": 1249.0,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "NAVINFLUOR",
@@ -26420,8 +26420,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 150.37,
-   "last_date": "2026-12-15"
+   "last_price": 144.35,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "JAGRAN",
@@ -26454,8 +26454,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 1329.2,
-   "last_date": "2026-12-15"
+   "last_price": 1315.3,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "MCX",
@@ -26471,8 +26471,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 3963.0,
-   "last_date": "2026-12-15"
+   "last_price": 3932.1,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "GLENMARK",
@@ -26488,8 +26488,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 3083.1,
-   "last_date": "2026-12-15"
+   "last_price": 3107.8,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "WELSPUNLIV",
@@ -26505,8 +26505,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 291.1,
-   "last_date": "2026-12-15"
+   "last_price": 285.7,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "UNITECH",
@@ -26539,8 +26539,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 389.45,
-   "last_date": "2026-12-15"
+   "last_price": 383.6,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "TORNTPHARM",
@@ -26556,8 +26556,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 5106.5,
-   "last_date": "2026-12-15"
+   "last_price": 5185.5,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "PTCIL",
@@ -26607,8 +26607,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 346.25,
-   "last_date": "2026-12-15"
+   "last_price": 346.35,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "DHAMPURSUG",
@@ -26624,8 +26624,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 184.44,
-   "last_date": "2026-12-15"
+   "last_price": 182.77,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "DWARKESH",
@@ -26641,8 +26641,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 47.83,
-   "last_date": "2026-12-15"
+   "last_price": 47.08,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "GEOJITFSL",
@@ -26675,8 +26675,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 117.02,
-   "last_date": "2026-12-15"
+   "last_price": 115.24,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "AETHER",
@@ -26692,8 +26692,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 1889.7,
-   "last_date": "2026-12-15"
+   "last_price": 1909.7,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "RAMCOSYS",
@@ -26709,8 +26709,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 598.75,
-   "last_date": "2026-12-15"
+   "last_price": 595.25,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "RAYMOND",
@@ -26743,8 +26743,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 778.1,
-   "last_date": "2026-12-15"
+   "last_price": 792.0,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "TSFINV",
@@ -26760,8 +26760,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 448.3,
-   "last_date": "2026-12-10"
+   "last_price": 450.55,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "RAYMONDREL",
@@ -26777,8 +26777,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 609.15,
-   "last_date": "2026-12-15"
+   "last_price": 597.5,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "POLYPLEX",
@@ -26811,8 +26811,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 1379.8,
-   "last_date": "2026-12-15"
+   "last_price": 1375.1,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "DATAPATTNS",
@@ -26828,8 +26828,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 4645.0,
-   "last_date": "2026-12-15"
+   "last_price": 4966.0,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "IDEAFORGE",
@@ -26862,8 +26862,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 14715.0,
-   "last_date": "2026-12-15"
+   "last_price": 14736.0,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "GSPCROP",
@@ -26879,8 +26879,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 491.3,
-   "last_date": "2026-12-15"
+   "last_price": 491.05,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "RACLGEAR",
@@ -26913,8 +26913,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 426.9,
-   "last_date": "2026-12-15"
+   "last_price": 427.65,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "ORCHPHARMA",
@@ -26964,8 +26964,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 460.05,
-   "last_date": "2026-12-15"
+   "last_price": 441.25,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "HAL",
@@ -26981,8 +26981,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 5509.5,
-   "last_date": "2026-12-15"
+   "last_price": 5516.5,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "PHOENIXLTD",
@@ -27015,8 +27015,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 756.85,
-   "last_date": "2026-12-15"
+   "last_price": 764.25,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "TECHM",
@@ -27083,8 +27083,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 683.0,
-   "last_date": "2026-12-15"
+   "last_price": 678.35,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "URBANCO",
@@ -27100,8 +27100,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 193.82,
-   "last_date": "2026-12-15"
+   "last_price": 194.9,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "NECCLTD",
@@ -27151,8 +27151,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 2826.5,
-   "last_date": "2026-12-15"
+   "last_price": 2757.4,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "SHARDAMOTR",
@@ -27168,8 +27168,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 1175.0,
-   "last_date": "2026-12-15"
+   "last_price": 1127.7,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "CUPID",
@@ -27185,8 +27185,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 442.25,
-   "last_date": "2026-12-15"
+   "last_price": 444.8,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "KITEX",
@@ -27236,8 +27236,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 169.0,
-   "last_date": "2026-12-15"
+   "last_price": 167.55,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "ITCHOTELS",
@@ -27253,8 +27253,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 201.17,
-   "last_date": "2026-12-15"
+   "last_price": 201.81,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "RADICO",
@@ -27355,8 +27355,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 369.95,
-   "last_date": "2026-12-15"
+   "last_price": 371.3,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "MRF",
@@ -27423,8 +27423,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 1425.8,
-   "last_date": "2026-12-15"
+   "last_price": 1431.0,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "SBILIFE",
@@ -27525,8 +27525,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 2670.3,
-   "last_date": "2026-12-15"
+   "last_price": 2635.7,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "DOMS",
@@ -27542,8 +27542,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 2365.4,
-   "last_date": "2026-12-15"
+   "last_price": 2355.2,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "SEDEMAC",
@@ -27559,8 +27559,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 3388.6,
-   "last_date": "2026-12-15"
+   "last_price": 3415.8,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "AUBANK",
@@ -27593,8 +27593,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 2339.2,
-   "last_date": "2026-12-15"
+   "last_price": 2311.5,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "CENTENKA",
@@ -27627,8 +27627,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 7434.0,
-   "last_date": "2026-12-15"
+   "last_price": 7436.0,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "CYIENT",
@@ -27661,8 +27661,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 2391.3,
-   "last_date": "2026-12-15"
+   "last_price": 2347.5,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "ENRIN",
@@ -27678,8 +27678,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 3410.0,
-   "last_date": "2026-12-15"
+   "last_price": 3417.9,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "TIMEX",
@@ -27695,8 +27695,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 713.65,
-   "last_date": "2026-12-15"
+   "last_price": 735.0,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "SWARAJ",
@@ -27729,8 +27729,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 744.85,
-   "last_date": "2026-12-15"
+   "last_price": 737.6,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "RKFORGE",
@@ -27746,8 +27746,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 913.7,
-   "last_date": "2026-12-15"
+   "last_price": 901.0,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "KRISHNADEF",
@@ -27763,8 +27763,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 1432.1,
-   "last_date": "2026-12-15"
+   "last_price": 1465.9,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "DBOL",
@@ -27780,8 +27780,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 156.8,
-   "last_date": "2026-12-10"
+   "last_price": 157.87,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "BSE",
@@ -27797,8 +27797,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 4060.0,
-   "last_date": "2026-12-15"
+   "last_price": 4033.8,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "DALMIASUG",
@@ -27814,8 +27814,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 550.4,
-   "last_date": "2026-12-15"
+   "last_price": 542.0,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "DEEPAKFERT",
@@ -27827,10 +27827,10 @@
    "entry_price": 1517.0,
    "stop": 1398.97,
    "target": 1753.06,
-   "status": "OPEN",
-   "exit_date": null,
-   "exit_price": null,
-   "return_pct": null,
+   "status": "STOP",
+   "exit_date": "2026-12-16",
+   "exit_price": 1398.97,
+   "return_pct": -7.78,
    "last_price": 1407.9,
    "last_date": "2026-12-15"
   },
@@ -27882,8 +27882,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 2100.1,
-   "last_date": "2026-12-15"
+   "last_price": 2125.1,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "SIGMAADV",
@@ -27916,8 +27916,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 313.4,
-   "last_date": "2026-12-15"
+   "last_price": 311.35,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "GESHIP",
@@ -27929,10 +27929,10 @@
    "entry_price": 1618.2,
    "stop": 1524.2,
    "target": 1806.2,
-   "status": "OPEN",
-   "exit_date": null,
-   "exit_price": null,
-   "return_pct": null,
+   "status": "STOP",
+   "exit_date": "2026-12-16",
+   "exit_price": 1524.2,
+   "return_pct": -5.81,
    "last_price": 1553.0,
    "last_date": "2026-12-15"
   },
@@ -27984,8 +27984,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 433.8,
-   "last_date": "2026-12-15"
+   "last_price": 442.3,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "GRAPHITE",
@@ -27997,10 +27997,10 @@
    "entry_price": 820.9,
    "stop": 771.44,
    "target": 919.82,
-   "status": "OPEN",
-   "exit_date": null,
-   "exit_price": null,
-   "return_pct": null,
+   "status": "STOP",
+   "exit_date": "2026-12-16",
+   "exit_price": 771.44,
+   "return_pct": -6.03,
    "last_price": 776.15,
    "last_date": "2026-12-15"
   },
@@ -28018,8 +28018,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 54.92,
-   "last_date": "2026-12-15"
+   "last_price": 56.02,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "BAJAJHCARE",
@@ -28069,8 +28069,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 2582.5,
-   "last_date": "2026-12-15"
+   "last_price": 2549.2,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "SYNCOMF",
@@ -28086,8 +28086,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 29.52,
-   "last_date": "2026-12-15"
+   "last_price": 30.11,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "NEOGEN",
@@ -28154,8 +28154,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 208.53,
-   "last_date": "2026-12-15"
+   "last_price": 206.02,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "HUBTOWN",
@@ -28171,8 +28171,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 240.39,
-   "last_date": "2026-12-15"
+   "last_price": 256.27,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "ZENTEC",
@@ -28188,8 +28188,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 1851.6,
-   "last_date": "2026-12-15"
+   "last_price": 1872.5,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "ARFIN",
@@ -28222,8 +28222,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 880.3,
-   "last_date": "2026-12-15"
+   "last_price": 859.45,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "SBCL",
@@ -28239,8 +28239,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 1170.6,
-   "last_date": "2026-12-15"
+   "last_price": 1170.2,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "QPOWER",
@@ -28256,8 +28256,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 1639.0,
-   "last_date": "2026-12-15"
+   "last_price": 1643.5,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "NESCO",
@@ -28273,8 +28273,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 1116.6,
-   "last_date": "2026-12-15"
+   "last_price": 1111.1,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "VMART",
@@ -28290,8 +28290,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 809.75,
-   "last_date": "2026-12-15"
+   "last_price": 796.05,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "CARRARO",
@@ -28324,8 +28324,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 2718.2,
-   "last_date": "2026-12-15"
+   "last_price": 2778.3,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "SANGHVIMOV",
@@ -28341,8 +28341,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 386.25,
-   "last_date": "2026-12-15"
+   "last_price": 383.55,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "THOMASCOTT",
@@ -28371,10 +28371,10 @@
    "entry_price": 493.75,
    "stop": 449.52,
    "target": 582.21,
-   "status": "OPEN",
-   "exit_date": null,
-   "exit_price": null,
-   "return_pct": null,
+   "status": "STOP",
+   "exit_date": "2026-12-16",
+   "exit_price": 449.52,
+   "return_pct": -8.96,
    "last_price": 467.65,
    "last_date": "2026-12-15"
   },
@@ -28477,8 +28477,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 621.9,
-   "last_date": "2026-12-15"
+   "last_price": 621.25,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "INDGN",
@@ -28494,8 +28494,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 702.25,
-   "last_date": "2026-12-15"
+   "last_price": 685.85,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "AARTIPHARM",
@@ -28511,8 +28511,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 1186.3,
-   "last_date": "2026-12-15"
+   "last_price": 1158.9,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "COHANCE",
@@ -28528,8 +28528,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 545.75,
-   "last_date": "2026-12-15"
+   "last_price": 541.65,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "ABBOTINDIA",
@@ -28579,8 +28579,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 1096.4,
-   "last_date": "2026-12-15"
+   "last_price": 1117.6,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "KAPSTON",
@@ -28664,8 +28664,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 1299.2,
-   "last_date": "2026-12-15"
+   "last_price": 1290.8,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "AKUMS",
@@ -28681,8 +28681,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 891.65,
-   "last_date": "2026-12-15"
+   "last_price": 898.25,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "CMPDI",
@@ -28698,8 +28698,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 208.23,
-   "last_date": "2026-12-15"
+   "last_price": 206.91,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "JAYBARMARU",
@@ -28732,8 +28732,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 2510.6,
-   "last_date": "2026-12-15"
+   "last_price": 2503.5,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "NETWEB",
@@ -28749,8 +28749,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 4410.7,
-   "last_date": "2026-12-15"
+   "last_price": 4373.6,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "KIRLOSENG",
@@ -28800,8 +28800,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 273.86,
-   "last_date": "2026-12-15"
+   "last_price": 276.7,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "FLUOROCHEM",
@@ -28817,8 +28817,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 5565.2,
-   "last_date": "2026-12-15"
+   "last_price": 5547.9,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "GROWW",
@@ -28834,8 +28834,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 234.18,
-   "last_date": "2026-12-15"
+   "last_price": 237.19,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "KOTAKBANK",
@@ -28868,8 +28868,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 373.9,
-   "last_date": "2026-12-15"
+   "last_price": 364.0,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "RPEL",
@@ -28885,8 +28885,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 2096.6,
-   "last_date": "2026-12-15"
+   "last_price": 2040.6,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "MAGADSUGAR",
@@ -28936,8 +28936,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 513.65,
-   "last_date": "2026-12-15"
+   "last_price": 514.95,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "KSHINTL",
@@ -28953,8 +28953,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 1042.0,
-   "last_date": "2026-12-15"
+   "last_price": 1048.7,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "STARHEALTH",
@@ -28970,8 +28970,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 614.4,
-   "last_date": "2026-12-15"
+   "last_price": 610.85,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "HINDUNILVR",
@@ -28987,8 +28987,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 2180.0,
-   "last_date": "2026-12-15"
+   "last_price": 2173.1,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "LMW",
@@ -29004,8 +29004,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 19245.0,
-   "last_date": "2026-12-15"
+   "last_price": 19000.0,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "RBLBANK",
@@ -29021,8 +29021,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 416.5,
-   "last_date": "2026-12-15"
+   "last_price": 408.75,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "BALRAMCHIN",
@@ -29038,8 +29038,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 661.15,
-   "last_date": "2026-12-15"
+   "last_price": 651.2,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "ZOTA",
@@ -29072,8 +29072,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 23290.0,
-   "last_date": "2026-12-15"
+   "last_price": 22840.0,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "STUDDS",
@@ -29106,8 +29106,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 1094.2,
-   "last_date": "2026-12-15"
+   "last_price": 1090.6,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "TATVA",
@@ -29123,8 +29123,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 1612.6,
-   "last_date": "2026-12-15"
+   "last_price": 1640.8,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "JAYNECOIND",
@@ -29140,8 +29140,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 94.86,
-   "last_date": "2026-12-15"
+   "last_price": 95.1,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "PARAS",
@@ -29157,8 +29157,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 1442.8,
-   "last_date": "2026-12-15"
+   "last_price": 1518.6,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "SUDEEPPHRM",
@@ -29174,8 +29174,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 1476.8,
-   "last_date": "2026-12-15"
+   "last_price": 1573.0,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "DIVISLAB",
@@ -29191,8 +29191,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 12920.0,
-   "last_date": "2026-12-15"
+   "last_price": 12708.0,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "CARRARO",
@@ -29225,8 +29225,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 102.86,
-   "last_date": "2026-12-15"
+   "last_price": 103.34,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "TECHM",
@@ -29242,8 +29242,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 958.35,
-   "last_date": "2026-12-15"
+   "last_price": 940.0,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "JYOTICNC",
@@ -29259,8 +29259,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 1163.6,
-   "last_date": "2026-12-15"
+   "last_price": 1151.6,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "SBC",
@@ -29310,8 +29310,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 174.39,
-   "last_date": "2026-12-15"
+   "last_price": 165.52,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "KOVAI",
@@ -29344,8 +29344,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 1021.35,
-   "last_date": "2026-12-15"
+   "last_price": 1029.65,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "BANKBARODA",
@@ -29361,8 +29361,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 296.45,
-   "last_date": "2026-12-15"
+   "last_price": 288.25,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "CIPLA",
@@ -29378,8 +29378,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 1523.0,
-   "last_date": "2026-12-15"
+   "last_price": 1520.7,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "TATAELXSI",
@@ -29412,8 +29412,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 2111.1,
-   "last_date": "2026-12-15"
+   "last_price": 2117.8,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "SAKSOFT",
@@ -29429,8 +29429,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 165.08,
-   "last_date": "2026-12-15"
+   "last_price": 159.1,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "SYNGENE",
@@ -29442,10 +29442,10 @@
    "entry_price": 467.0,
    "stop": 439.32,
    "target": 522.36,
-   "status": "OPEN",
-   "exit_date": null,
-   "exit_price": null,
-   "return_pct": null,
+   "status": "STOP",
+   "exit_date": "2026-12-16",
+   "exit_price": 439.32,
+   "return_pct": -5.93,
    "last_price": 453.6,
    "last_date": "2026-12-15"
   },
@@ -29459,10 +29459,10 @@
    "entry_price": 344.85,
    "stop": 313.43,
    "target": 407.69,
-   "status": "OPEN",
-   "exit_date": null,
-   "exit_price": null,
-   "return_pct": null,
+   "status": "TARGET",
+   "exit_date": "2026-12-16",
+   "exit_price": 407.69,
+   "return_pct": 18.22,
    "last_price": 388.1,
    "last_date": "2026-12-15"
   },
@@ -29514,8 +29514,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 500.9,
-   "last_date": "2026-12-15"
+   "last_price": 500.3,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "GILLETTE",
@@ -29531,8 +29531,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 7505.0,
-   "last_date": "2026-12-15"
+   "last_price": 7555.0,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "DODLA",
@@ -29561,10 +29561,10 @@
    "entry_price": 1221.9,
    "stop": 1150.27,
    "target": 1365.16,
-   "status": "OPEN",
-   "exit_date": null,
-   "exit_price": null,
-   "return_pct": null,
+   "status": "STOP",
+   "exit_date": "2026-12-16",
+   "exit_price": 1150.27,
+   "return_pct": -5.86,
    "last_price": 1164.1,
    "last_date": "2026-12-15"
   },
@@ -29599,8 +29599,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 556.0,
-   "last_date": "2026-12-15"
+   "last_price": 554.85,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "FRACTAL",
@@ -29616,8 +29616,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 835.95,
-   "last_date": "2026-12-15"
+   "last_price": 833.65,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "UDS",
@@ -29633,8 +29633,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 225.42,
-   "last_date": "2026-12-15"
+   "last_price": 228.43,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "COCKERILL",
@@ -29667,8 +29667,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 182.08,
-   "last_date": "2026-12-15"
+   "last_price": 175.01,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "SYRMA",
@@ -29684,8 +29684,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 1608.8,
-   "last_date": "2026-12-15"
+   "last_price": 1608.0,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "RACLGEAR",
@@ -29697,10 +29697,10 @@
    "entry_price": 1967.5,
    "stop": 1796.18,
    "target": 2310.14,
-   "status": "OPEN",
-   "exit_date": null,
-   "exit_price": null,
-   "return_pct": null,
+   "status": "STOP",
+   "exit_date": "2026-12-16",
+   "exit_price": 1796.18,
+   "return_pct": -8.71,
    "last_price": 1893.1,
    "last_date": "2026-12-15"
   },
@@ -29735,8 +29735,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 1116.95,
-   "last_date": "2026-12-15"
+   "last_price": 1091.5,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "FINEORG",
@@ -29752,8 +29752,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 6511.5,
-   "last_date": "2026-12-15"
+   "last_price": 6336.0,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "ANTHEM",
@@ -29786,8 +29786,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 620.8,
-   "last_date": "2026-12-15"
+   "last_price": 616.5,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "CYIENT",
@@ -29803,8 +29803,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 1410.4,
-   "last_date": "2026-12-15"
+   "last_price": 1425.3,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "HCLTECH",
@@ -29820,8 +29820,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 1528.8,
-   "last_date": "2026-12-15"
+   "last_price": 1472.5,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "CHEMPLASTS",
@@ -29837,8 +29837,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 334.9,
-   "last_date": "2026-12-15"
+   "last_price": 324.1,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "MANCREDIT",
@@ -29854,8 +29854,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 303.25,
-   "last_date": "2026-12-15"
+   "last_price": 300.9,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "ROSSTECH",
@@ -29871,8 +29871,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 1669.1,
-   "last_date": "2026-12-15"
+   "last_price": 1636.0,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "NYKAA",
@@ -29888,8 +29888,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 376.8,
-   "last_date": "2026-12-15"
+   "last_price": 375.0,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "ATHERENERG",
@@ -29905,8 +29905,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 2061.0,
-   "last_date": "2026-12-15"
+   "last_price": 2052.3,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "ASAHIINDIA",
@@ -29922,8 +29922,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 1224.9,
-   "last_date": "2026-12-15"
+   "last_price": 1217.6,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "QUICKHEAL",
@@ -29956,8 +29956,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 556.0,
-   "last_date": "2026-12-15"
+   "last_price": 565.65,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "ZENSARTECH",
@@ -29973,8 +29973,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 571.25,
-   "last_date": "2026-12-15"
+   "last_price": 551.65,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "VBL",
@@ -30003,10 +30003,10 @@
    "entry_price": 202.36,
    "stop": 191.57,
    "target": 223.94,
-   "status": "OPEN",
-   "exit_date": null,
-   "exit_price": null,
-   "return_pct": null,
+   "status": "STOP",
+   "exit_date": "2026-12-16",
+   "exit_price": 191.57,
+   "return_pct": -5.33,
    "last_price": 194.19,
    "last_date": "2026-12-15"
   },
@@ -30041,8 +30041,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 4477.4,
-   "last_date": "2026-12-15"
+   "last_price": 4342.8,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "SIGNATURE",
@@ -30075,8 +30075,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 526.35,
-   "last_date": "2026-12-15"
+   "last_price": 526.5,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "DIXON",
@@ -30109,8 +30109,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 1696.0,
-   "last_date": "2026-12-15"
+   "last_price": 1679.5,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "MARINE",
@@ -30126,8 +30126,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 469.45,
-   "last_date": "2026-12-15"
+   "last_price": 495.25,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "BHARATFORG",
@@ -30143,8 +30143,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 1975.0,
-   "last_date": "2026-12-15"
+   "last_price": 1953.6,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "HSCL",
@@ -30160,8 +30160,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 588.95,
-   "last_date": "2026-12-15"
+   "last_price": 578.35,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "CPPLUS",
@@ -30177,8 +30177,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 4428.0,
-   "last_date": "2026-12-15"
+   "last_price": 4400.0,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "FORTIS",
@@ -30194,8 +30194,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 882.0,
-   "last_date": "2026-12-15"
+   "last_price": 893.0,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "AMBER",
@@ -30211,8 +30211,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 6774.0,
-   "last_date": "2026-12-15"
+   "last_price": 6683.0,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "AVALON",
@@ -30228,8 +30228,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 2132.1,
-   "last_date": "2026-12-15"
+   "last_price": 2146.8,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "BIOCON",
@@ -30245,8 +30245,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 421.0,
-   "last_date": "2026-12-15"
+   "last_price": 422.75,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "FORCEMOT",
@@ -30262,8 +30262,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 25745.0,
-   "last_date": "2026-12-15"
+   "last_price": 25380.0,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "INDHOTEL",
@@ -30279,8 +30279,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 911.4,
-   "last_date": "2026-12-15"
+   "last_price": 907.1,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "CRAFTSMAN",
@@ -30296,8 +30296,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 12957.0,
-   "last_date": "2026-12-15"
+   "last_price": 13494.0,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "SHALPAINTS",
@@ -30313,8 +30313,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 141.14,
-   "last_date": "2026-12-15"
+   "last_price": 146.09,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "DSSL",
@@ -30330,8 +30330,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 1210.4,
-   "last_date": "2026-12-15"
+   "last_price": 1182.3,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "ELECON",
@@ -30364,8 +30364,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 450.4,
-   "last_date": "2026-12-15"
+   "last_price": 451.65,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "BLSE",
@@ -30381,8 +30381,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 164.85,
-   "last_date": "2026-12-15"
+   "last_price": 171.46,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "EMUDHRA",
@@ -30394,10 +30394,10 @@
    "entry_price": 537.9,
    "stop": 488.9,
    "target": 635.9,
-   "status": "OPEN",
-   "exit_date": null,
-   "exit_price": null,
-   "return_pct": null,
+   "status": "TARGET",
+   "exit_date": "2026-12-16",
+   "exit_price": 635.9,
+   "return_pct": 18.22,
    "last_price": 615.05,
    "last_date": "2026-12-15"
   },
@@ -30432,8 +30432,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 56.32,
-   "last_date": "2026-12-15"
+   "last_price": 55.56,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "NRL",
@@ -30449,8 +30449,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 206.66,
-   "last_date": "2026-12-15"
+   "last_price": 208.27,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "ETERNAL",
@@ -30466,8 +30466,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 408.6,
-   "last_date": "2026-12-15"
+   "last_price": 410.7,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "DIACABS",
@@ -30483,8 +30483,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 414.55,
-   "last_date": "2026-12-15"
+   "last_price": 425.25,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "SPAL",
@@ -30551,8 +30551,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 3538.6,
-   "last_date": "2026-12-15"
+   "last_price": 3553.9,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "KIRLPNU",
@@ -30568,8 +30568,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 676.9,
-   "last_date": "2026-12-15"
+   "last_price": 683.3,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "MBEL",
@@ -30619,8 +30619,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 2709.6,
-   "last_date": "2026-12-15"
+   "last_price": 2670.8,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "HIKAL",
@@ -30636,8 +30636,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 247.77,
-   "last_date": "2026-12-15"
+   "last_price": 240.6,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "APOLLOTYRE",
@@ -30653,8 +30653,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 455.35,
-   "last_date": "2026-12-15"
+   "last_price": 451.15,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "HPL",
@@ -30687,8 +30687,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 1264.5,
-   "last_date": "2026-12-15"
+   "last_price": 1258.2,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "CORONA",
@@ -30704,8 +30704,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 2686.7,
-   "last_date": "2026-12-15"
+   "last_price": 2715.7,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "BANCOINDIA",
@@ -30721,8 +30721,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 770.2,
-   "last_date": "2026-12-15"
+   "last_price": 744.2,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "DCW",
@@ -30738,8 +30738,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 51.02,
-   "last_date": "2026-12-15"
+   "last_price": 51.36,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "SHADOWFAX",
@@ -30755,8 +30755,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 326.3,
-   "last_date": "2026-12-15"
+   "last_price": 325.0,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "ENDURANCE",
@@ -30768,10 +30768,10 @@
    "entry_price": 2723.5,
    "stop": 2556.91,
    "target": 3056.68,
-   "status": "OPEN",
-   "exit_date": null,
-   "exit_price": null,
-   "return_pct": null,
+   "status": "TARGET",
+   "exit_date": "2026-12-16",
+   "exit_price": 3056.68,
+   "return_pct": 12.23,
    "last_price": 3022.3,
    "last_date": "2026-12-15"
   },
@@ -30789,8 +30789,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 3691.8,
-   "last_date": "2026-12-15"
+   "last_price": 3645.9,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "INDIGO",
@@ -30806,8 +30806,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 5793.0,
-   "last_date": "2026-12-15"
+   "last_price": 5771.5,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "AXISBANK",
@@ -30823,8 +30823,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 1462.3,
-   "last_date": "2026-12-15"
+   "last_price": 1451.0,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "JUBLPHARMA",
@@ -30840,8 +30840,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 1129.0,
-   "last_date": "2026-12-15"
+   "last_price": 1124.0,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "MAHABANK",
@@ -30853,10 +30853,10 @@
    "entry_price": 107.16,
    "stop": 100.11,
    "target": 121.26,
-   "status": "OPEN",
-   "exit_date": null,
-   "exit_price": null,
-   "return_pct": null,
+   "status": "STOP",
+   "exit_date": "2026-12-16",
+   "exit_price": 100.11,
+   "return_pct": -6.58,
    "last_price": 104.26,
    "last_date": "2026-12-15"
   },
@@ -30874,8 +30874,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 378.7,
-   "last_date": "2026-12-15"
+   "last_price": 374.4,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "ARKADE",
@@ -30908,8 +30908,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 1389.8,
-   "last_date": "2026-12-15"
+   "last_price": 1361.4,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "APOLLOHOSP",
@@ -30925,8 +30925,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 9576.5,
-   "last_date": "2026-12-15"
+   "last_price": 9571.5,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "KAMDHENU",
@@ -30942,8 +30942,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 39.95,
-   "last_date": "2026-12-15"
+   "last_price": 39.03,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "MARSONS",
@@ -30959,8 +30959,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 200.74,
-   "last_date": "2026-12-15"
+   "last_price": 197.47,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "SHRIPISTON",
@@ -30976,8 +30976,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 4737.9,
-   "last_date": "2026-12-15"
+   "last_price": 4590.1,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "SETL",
@@ -30993,8 +30993,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 465.8,
-   "last_date": "2026-12-15"
+   "last_price": 460.5,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "APEX",
@@ -31010,8 +31010,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 373.6,
-   "last_date": "2026-12-15"
+   "last_price": 365.0,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "COROMANDEL",
@@ -31027,8 +31027,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 2109.5,
-   "last_date": "2026-12-15"
+   "last_price": 2028.3,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "QUICKHEAL",
@@ -31044,8 +31044,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 278.33,
-   "last_date": "2026-12-15"
+   "last_price": 287.66,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "SANOFI",
@@ -31061,8 +31061,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 3398.5,
-   "last_date": "2026-12-15"
+   "last_price": 3376.2,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "GRANULES",
@@ -31078,8 +31078,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 864.9,
-   "last_date": "2026-12-15"
+   "last_price": 851.45,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "SOLARA",
@@ -31095,8 +31095,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 693.05,
-   "last_date": "2026-12-15"
+   "last_price": 728.5,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "SALSTEEL",
@@ -31112,8 +31112,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 101.33,
-   "last_date": "2026-12-15"
+   "last_price": 98.5,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "BLUESTONE",
@@ -31129,8 +31129,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 743.4,
-   "last_date": "2026-12-15"
+   "last_price": 739.05,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "MANAKCOAT",
@@ -31146,8 +31146,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 200.6,
-   "last_date": "2026-12-15"
+   "last_price": 197.4,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "BAJAJHCARE",
@@ -31163,8 +31163,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 414.05,
-   "last_date": "2026-12-15"
+   "last_price": 451.85,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "RUBICON",
@@ -31180,8 +31180,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 2051.2,
-   "last_date": "2026-12-15"
+   "last_price": 2153.0,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "DIFFNKG",
@@ -31197,8 +31197,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 497.5,
-   "last_date": "2026-12-15"
+   "last_price": 480.05,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "GMMPFAUDLR",
@@ -31214,8 +31214,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 1601.5,
-   "last_date": "2026-12-15"
+   "last_price": 1573.0,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "STYLEBAAZA",
@@ -31231,8 +31231,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 695.2,
-   "last_date": "2026-12-15"
+   "last_price": 683.6,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "ASTERDM",
@@ -31248,8 +31248,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 856.1,
-   "last_date": "2026-12-15"
+   "last_price": 880.95,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "INGERRAND",
@@ -31265,8 +31265,8 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 4132.3,
-   "last_date": "2026-12-15"
+   "last_price": 4204.8,
+   "last_date": "2026-12-16"
   },
   {
    "symbol": "ADFFOODS",
@@ -31282,8 +31282,144 @@
    "exit_date": null,
    "exit_price": null,
    "return_pct": null,
-   "last_price": 266.02,
-   "last_date": "2026-12-15"
+   "last_price": 260.85,
+   "last_date": "2026-12-16"
+  },
+  {
+   "symbol": "AJAXENGG",
+   "grade": "RAW",
+   "signal": "D20_BREAKOUT",
+   "reason": "fresh 52-week high \u2014 RS 87, Vol 5.28x, RSI 79.3, Dlv 46% \u2014 raw signal",
+   "industry": "\u2014",
+   "entry_date": "2026-12-16",
+   "entry_price": 703.3,
+   "stop": 653.04,
+   "target": 803.82,
+   "status": "OPEN",
+   "exit_date": null,
+   "exit_price": null,
+   "return_pct": null,
+   "last_price": 703.3,
+   "last_date": "2026-12-16"
+  },
+  {
+   "symbol": "VINYLINDIA",
+   "grade": "RAW",
+   "signal": "D20_BREAKOUT",
+   "reason": "fresh 52-week high \u2014 RS 96, Vol 6.39x, RSI 84.6, Dlv 38% \u2014 raw signal",
+   "industry": "\u2014",
+   "entry_date": "2026-12-16",
+   "entry_price": 337.3,
+   "stop": 306.14,
+   "target": 399.62,
+   "status": "OPEN",
+   "exit_date": null,
+   "exit_price": null,
+   "return_pct": null,
+   "last_price": 337.3,
+   "last_date": "2026-12-16"
+  },
+  {
+   "symbol": "MENONBE",
+   "grade": "A",
+   "signal": "D20_BREAKOUT",
+   "reason": "fresh 52-week high \u2014 RS 98, Vol 1.64x, RSI 66.6, Dlv 52% \u2014 A-grade (RS>=80, Vol>=1.5x, RSI<78)",
+   "industry": "\u2014",
+   "entry_date": "2026-12-16",
+   "entry_price": 397.7,
+   "stop": 346.43,
+   "target": 500.24,
+   "status": "OPEN",
+   "exit_date": null,
+   "exit_price": null,
+   "return_pct": null,
+   "last_price": 397.7,
+   "last_date": "2026-12-16"
+  },
+  {
+   "symbol": "BLS",
+   "grade": "RAW",
+   "signal": "D20_BREAKOUT",
+   "reason": "55-day channel breakout \u2014 RS 70, Vol 11.13x, RSI 72.5, Dlv 40% \u2014 raw signal",
+   "industry": "Consumer Services",
+   "entry_date": "2026-12-16",
+   "entry_price": 255.89,
+   "stop": 238.7,
+   "target": 290.27,
+   "status": "OPEN",
+   "exit_date": null,
+   "exit_price": null,
+   "return_pct": null,
+   "last_price": 255.89,
+   "last_date": "2026-12-16"
+  },
+  {
+   "symbol": "SBC",
+   "grade": "RAW",
+   "signal": "D20_BREAKOUT",
+   "reason": "fresh 52-week high \u2014 RS 98, Vol 0.22x, RSI 86.0, Dlv 34% \u2014 raw signal",
+   "industry": "\u2014",
+   "entry_date": "2026-12-16",
+   "entry_price": 82.9,
+   "stop": 78.52,
+   "target": 91.66,
+   "status": "OPEN",
+   "exit_date": null,
+   "exit_price": null,
+   "return_pct": null,
+   "last_price": 82.9,
+   "last_date": "2026-12-16"
+  },
+  {
+   "symbol": "POLYMED",
+   "grade": "RAW",
+   "signal": "D20_BREAKOUT",
+   "reason": "20-day high breakout \u2014 RS 60, Vol 6.39x, RSI 62.5, Dlv 27% \u2014 raw signal",
+   "industry": "Healthcare",
+   "entry_date": "2026-12-16",
+   "entry_price": 1697.0,
+   "stop": 1582.35,
+   "target": 1926.3,
+   "status": "OPEN",
+   "exit_date": null,
+   "exit_price": null,
+   "return_pct": null,
+   "last_price": 1697.0,
+   "last_date": "2026-12-16"
+  },
+  {
+   "symbol": "JAYKAY",
+   "grade": "RAW",
+   "signal": "D20_BREAKOUT",
+   "reason": "20-day high breakout \u2014 RS 91, Vol 3.41x, RSI 62.6, Dlv 42% \u2014 raw signal",
+   "industry": "\u2014",
+   "entry_date": "2026-12-16",
+   "entry_price": 220.0,
+   "stop": 194.44,
+   "target": 271.12,
+   "status": "OPEN",
+   "exit_date": null,
+   "exit_price": null,
+   "return_pct": null,
+   "last_price": 220.0,
+   "last_date": "2026-12-16"
+  },
+  {
+   "symbol": "JUNIPER",
+   "grade": "RAW",
+   "signal": "D20_BREAKOUT",
+   "reason": "20-day high breakout \u2014 RS 64, Vol 10.43x, RSI 75.9, Dlv 44% \u2014 raw signal",
+   "industry": "\u2014",
+   "entry_date": "2026-12-16",
+   "entry_price": 217.25,
+   "stop": 203.28,
+   "target": 245.19,
+   "status": "OPEN",
+   "exit_date": null,
+   "exit_price": null,
+   "return_pct": null,
+   "last_price": 217.25,
+   "last_date": "2026-12-16"
   }
  ],
  "nav_history": [
@@ -32524,6 +32660,18 @@
    "nifty_idx": 107.612,
    "day_pnl_frac": 0.62002,
    "day_base_trades": 1822
+  },
+  {
+   "date": "2026-12-16",
+   "a_nav": 99.405,
+   "a_trades": 366,
+   "raw_nav": 100.219,
+   "raw_trades": 1487,
+   "tot_nav": 100.058,
+   "tot_trades": 1853,
+   "nifty_idx": 107.053,
+   "day_pnl_frac": -0.899864,
+   "day_base_trades": 1845
   }
  ],
  "nifty_base": 24068.6
