@@ -32491,6 +32491,40 @@
    "return_pct": null,
    "last_price": 304.9,
    "last_date": "2026-12-22"
+  },
+  {
+   "symbol": "ACUTAAS",
+   "grade": "A",
+   "signal": "D20_BREAKOUT",
+   "reason": "fresh 52-week high \u2014 RS 92, Vol 1.92x, RSI 70.3, Dlv 36% \u2014 A-grade (RS>=80, Vol>=1.5x, RSI<78)",
+   "industry": "Healthcare",
+   "entry_date": "2026-12-22",
+   "entry_price": 4443.5,
+   "stop": 4158.48,
+   "target": 5013.54,
+   "status": "OPEN",
+   "exit_date": null,
+   "exit_price": null,
+   "return_pct": null,
+   "last_price": 4443.5,
+   "last_date": "2026-12-22"
+  },
+  {
+   "symbol": "JSWHL",
+   "grade": "RAW",
+   "signal": "D20_BREAKOUT",
+   "reason": "55-day channel breakout \u2014 RS 92, Vol 10.66x, RSI 84.2, Dlv 4% \u2014 raw signal",
+   "industry": "\u2014",
+   "entry_date": "2026-12-22",
+   "entry_price": 14743.0,
+   "stop": 13601.79,
+   "target": 17025.42,
+   "status": "OPEN",
+   "exit_date": null,
+   "exit_price": null,
+   "return_pct": null,
+   "last_price": 14743.0,
+   "last_date": "2026-12-22"
   }
  ],
  "nav_history": [
@@ -33782,12 +33816,12 @@
   },
   {
    "date": "2026-12-22",
-   "a_nav": 99.427,
-   "a_trades": 383,
+   "a_nav": 99.429,
+   "a_trades": 384,
    "raw_nav": 100.058,
-   "raw_trades": 1533,
+   "raw_trades": 1534,
    "tot_nav": 99.932,
-   "tot_trades": 1916,
+   "tot_trades": 1918,
    "nifty_idx": 106.207,
    "day_pnl_frac": -3.06183,
    "day_base_trades": 1912
