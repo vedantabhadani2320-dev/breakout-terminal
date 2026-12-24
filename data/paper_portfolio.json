@@ -32848,6 +32848,23 @@
    "return_pct": null,
    "last_price": 409.75,
    "last_date": "2026-12-24"
+  },
+  {
+   "symbol": "FINEORG",
+   "grade": "RAW",
+   "signal": "D20_BREAKOUT",
+   "reason": "fresh 52-week high \u2014 RS 96, Vol 5.95x, RSI 79.2, Dlv 20% \u2014 raw signal",
+   "industry": "\u2014",
+   "entry_date": "2026-12-24",
+   "entry_price": 7271.5,
+   "stop": 6774.0,
+   "target": 8266.5,
+   "status": "OPEN",
+   "exit_date": null,
+   "exit_price": null,
+   "return_pct": null,
+   "last_price": 7271.5,
+   "last_date": "2026-12-24"
   }
  ],
  "nav_history": [
@@ -34166,9 +34183,9 @@
    "a_nav": 99.386,
    "a_trades": 390,
    "raw_nav": 100.003,
-   "raw_trades": 1547,
+   "raw_trades": 1548,
    "tot_nav": 99.879,
-   "tot_trades": 1937,
+   "tot_trades": 1938,
    "nifty_idx": 106.055,
    "day_pnl_frac": -1.933462,
    "day_base_trades": 1930
