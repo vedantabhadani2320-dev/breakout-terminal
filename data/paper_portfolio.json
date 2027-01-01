@@ -33477,6 +33477,40 @@
    "return_pct": null,
    "last_price": 610.65,
    "last_date": "2027-01-01"
+  },
+  {
+   "symbol": "RKFORGE",
+   "grade": "RAW",
+   "signal": "D20_BREAKOUT",
+   "reason": "fresh 52-week high \u2014 RS 96, Vol 1.45x, RSI 67.0, Dlv 38% \u2014 raw signal",
+   "industry": "Automobile and Auto Components",
+   "entry_date": "2027-01-01",
+   "entry_price": 939.15,
+   "stop": 873.31,
+   "target": 1070.83,
+   "status": "OPEN",
+   "exit_date": null,
+   "exit_price": null,
+   "return_pct": null,
+   "last_price": 939.15,
+   "last_date": "2027-01-01"
+  },
+  {
+   "symbol": "FORCEMOT",
+   "grade": "RAW",
+   "signal": "D20_BREAKOUT",
+   "reason": "fresh 52-week high \u2014 RS 98, Vol 1.54x, RSI 82.3, Dlv 20% \u2014 raw signal",
+   "industry": "Automobile and Auto Components",
+   "entry_date": "2027-01-01",
+   "entry_price": 28100.0,
+   "stop": 26372.95,
+   "target": 31554.1,
+   "status": "OPEN",
+   "exit_date": null,
+   "exit_price": null,
+   "return_pct": null,
+   "last_price": 28100.0,
+   "last_date": "2027-01-01"
   }
  ],
  "nav_history": [
@@ -34855,9 +34889,9 @@
    "a_nav": 99.351,
    "a_trades": 399,
    "raw_nav": 99.817,
-   "raw_trades": 1575,
+   "raw_trades": 1577,
    "tot_nav": 99.723,
-   "tot_trades": 1974,
+   "tot_trades": 1976,
    "nifty_idx": 105.157,
    "day_pnl_frac": 0.670234,
    "day_base_trades": 1966

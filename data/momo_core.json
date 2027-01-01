@@ -1,6 +1,6 @@
 {
  "month": "2027-01",
- "rebalanced_today": true,
+ "rebalanced_today": false,
  "exposure": 1.0,
  "holdings": [
   {
@@ -17,7 +17,7 @@
    "close": 371.75,
    "chg_pct": 3.12,
    "mom_pct": 225.4,
-   "status": "ADD"
+   "status": "HOLD"
   },
   {
    "sym": "SPECTRUM",
@@ -33,7 +33,7 @@
    "close": 211.62,
    "chg_pct": 0.23,
    "mom_pct": 208.7,
-   "status": "ADD"
+   "status": "HOLD"
   },
   {
    "sym": "SPORTKING",
@@ -41,7 +41,7 @@
    "close": 241.27,
    "chg_pct": 7.18,
    "mom_pct": 197.3,
-   "status": "ADD"
+   "status": "HOLD"
   },
   {
    "sym": "SANSERA",
@@ -73,7 +73,7 @@
    "close": 2151.6,
    "chg_pct": 1.08,
    "mom_pct": 191.5,
-   "status": "ADD"
+   "status": "HOLD"
   },
   {
    "sym": "SKYGOLD",
@@ -89,7 +89,7 @@
    "close": 4495.1,
    "chg_pct": -1.84,
    "mom_pct": 184.6,
-   "status": "ADD"
+   "status": "HOLD"
   },
   {
    "sym": "SHILPAMED",
@@ -105,7 +105,7 @@
    "close": 2104.0,
    "chg_pct": 0.3,
    "mom_pct": 174.7,
-   "status": "ADD"
+   "status": "HOLD"
   },
   {
    "sym": "SHREEJISPG",
@@ -124,12 +124,5 @@
    "status": "HOLD"
   }
  ],
- "exits": [
-  "AEROFLEX",
-  "CUPID",
-  "RPTECH",
-  "SAKAR",
-  "SIGMAADV",
-  "SSWL"
- ]
+ "exits": []
 }
